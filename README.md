@@ -102,6 +102,14 @@ The ArchivesSpace accession record provides a high-level overview of the accessi
   * OPTIONAL: A list of [transcribed media labels](./media-labels.md), if applicable
 
 
+## Deaccession Policy
+
+The Deaccession policy outlines how and when deaccessioning happens within the Digital Stewardship unit in the University of Georgia Special Collections Library, comprised of the Hargrett Rare Book and Manuscript Library, the Walter J. Brown Media Archives and Peabody Awards Collection and the Richard B. Russell Library for Political Research and Studies. This policy only refers to materials that have been accepted or officially accessioned into the Library’s holdings. Materials discarded during the initial appraisal process are not included.  
+
+This policy is intended to ensure there is a transparent and systematic process documented for staff, donors, and researchers to understand what happens with collection materials. Deaccessioning happens during processing and reappraisal efforts of the Library to ensure resources are being used fairly and responsibly. 
+
+[Read the full policy here](./deaccession-policy.md)
+
 ## Policy Revision History
 
 The first born-digital accessioning workflow was adapted from the Russell Library digital accessioning workflow. The first draft was completed in 2017 by Adriane Hanson (Head of Digital Stewardship), Callie Holmes (Digital Archivist, Brown Media Archives), and Steve Armour (University Archives Processing and Digital Archivist, Hargrett Library). It was revised again in 2019 by Steve Armour and Brandon Pieczko (Processing and Digital Archivist, Russell Library).
